@@ -1,7 +1,0 @@
-{
-  "name": "HealthLens AI",
-  "description": "An intelligent health assistant that analyzes symptoms from text and images to provide informational guidance.",
-  "requestFramePermissions": [
-    "microphone"
-  ]
-}
